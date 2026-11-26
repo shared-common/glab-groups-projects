@@ -10,6 +10,8 @@ Thin GitHub Actions wrapper for explicit single-project GitLab mirrors.
 - Mirrors only the explicitly configured source repositories into their
   configured target groups without deriving target path segments from the
   source URL
+- Resolves each configured target group path at mirror time and creates missing
+  GitLab groups or subgroups before creating the project
 - Syncs the source default branch to the managed target branch named by
   `GIT_BRANCH_GLAB_FORKS`
 - Supports project-level `mirror_pristine_tar: true` for explicit projects that
