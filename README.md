@@ -22,6 +22,11 @@ Thin GitHub Actions wrapper for explicit single-project GitLab mirrors.
 - Schedules at minute 35 of hours 0, 6, 12, and 18 UTC
 - Publishes discovery, plan, report, CSV, JSON, and Parquet artifacts for each run
 
+The checked-in project inventory is PS5-focused. Previous-generation-only
+entries were removed, and the retained PS5 research set includes public
+repositories associated with the HackerOne and GTA 6 disclosure context. GTA 6
+itself has no public source repository to mirror.
+
 ## Validation
 
 ```sh
